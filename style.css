@@ -1,0 +1,259 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #4B0082, #2C0A47);
+    color: #222;
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+/* HERO */
+.hero {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #6B1E7A 0%, #3B0F5A 100%);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+}
+
+.onda-topo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+.hero-content {
+    max-width: 900px;
+    z-index: 2;
+}
+
+.hero h1 {
+    font-size: clamp(4rem, 14vw, 8rem);
+    line-height: 1;
+    margin-bottom: 15px;
+    text-shadow: 0 6px 25px rgba(0,0,0,0.7);
+}
+
+.subtitulo-hero {
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+    font-weight: 400;
+}
+
+.destaque {
+    background: #E11D48;
+    color: white;
+    padding: 14px 45px;
+    display: inline-block;
+    font-size: 1.45rem;
+    font-weight: bold;
+    border-radius: 6px;
+    box-shadow: 0 8px 25px rgba(225, 29, 72, 0.45);
+}
+
+/* Botão */
+.btn-comecar {
+    margin-top: 60px;
+    background: white;
+    color: #6B1E7A;
+    padding: 18px 55px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2rem;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.4);
+    transition: 0.3s;
+}
+
+.btn-comecar:hover {
+    transform: scale(1.08);
+}
+
+/* PAPEL (estilo jornal) */
+.papel-container {
+    background: #f4ede4;
+    padding: 80px 20px 120px;
+}
+
+.papel {
+    max-width: 1100px;
+    margin: 0 auto;
+    background: #fffef7;
+    padding: 80px 70px;
+    box-shadow: 0 25px 70px rgba(0,0,0,0.3);
+    border: 15px solid #4B0082;
+    position: relative;
+}
+
+.papel::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+        45deg,
+        transparent 0px,
+        transparent 25px,
+        rgba(139, 69, 19, 0.04) 25px,
+        rgba(139, 69, 19, 0.04) 50px
+    );
+    pointer-events: none;
+}
+
+/* Títulos */
+.titulo-secao {
+    font-size: 2.6rem;
+    color: #4B0082;
+    margin-bottom: 28px;
+    border-bottom: 5px solid #E11D48;
+    padding-bottom: 12px;
+    display: inline-block;
+}
+
+.vermelho {
+    color: #E11D48;
+}
+
+/* Textos */
+.texto-principal {
+    font-size: 1.2rem;
+    text-align: justify;
+    margin-bottom: 22px;
+}
+
+/* Grid Dados */
+.grid-dados {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+    margin: 40px 0;
+}
+
+.dado-item {
+    background: #fff;
+    border: 4px solid #E11D48;
+    padding: 25px 15px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.dado-item .numero {
+    font-size: 3.2rem;
+    font-weight: bold;
+    color: #E11D48;
+    display: block;
+    line-height: 1;
+}
+
+/* Sinais */
+.grid-sinais {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 18px;
+}
+
+.sinal {
+    background: #f8f1e3;
+    padding: 20px;
+    border-left: 7px solid #C026D3;
+    font-size: 1.15rem;
+}
+
+/* Cards */
+.tipos-grid, .campanhas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 35px 0;
+}
+
+.tipo-card, .campanha {
+    flex: 1;
+    min-width: 280px;
+    background: white;
+    padding: 28px;
+    border: 3px solid #6B1E7A;
+    border-radius: 8px;
+}
+
+/* Ajuda */
+.ajuda-contatos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 35px 0;
+}
+
+.botao-ajuda {
+    flex: 1;
+    min-width: 280px;
+    background: #E11D48;
+    color: white;
+    padding: 28px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 12px;
+    font-size: 1.35rem;
+    transition: 0.3s;
+}
+
+.botao-ajuda:hover {
+    transform: translateY(-6px);
+}
+
+/* Frases destaque */
+.frase-destaque, .frase-final {
+    font-size: 1.55rem;
+    text-align: center;
+    background: #4B0082;
+    color: white;
+    padding: 45px 30px;
+    margin: 45px 0;
+    border-radius: 8px;
+    line-height: 1.4;
+}
+
+/* Lista */
+.lista {
+    font-size: 1.2rem;
+    padding-left: 25px;
+}
+
+.lista li {
+    margin-bottom: 12px;
+}
+
+/* Footer */
+footer {
+    background: #2C0A47;
+    color: #ddd;
+    text-align: center;
+    padding: 45px 20px;
+    font-size: 1.1rem;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .papel {
+        padding: 50px 25px;
+        border-width: 10px;
+    }
+    .hero h1 {
+        font-size: 3.8rem;
+    }
+}
